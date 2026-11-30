@@ -6,6 +6,30 @@
   "packages": {
     "com.curiousbobby.avatar-exporter": {
       "versions": {
+        "1.0.11": {
+          "name": "com.curiousbobby.avatar-exporter",
+          "displayName": "Curious Bobby - Avatar Exporter",
+          "version": "1.0.11",
+          "unity": "2022.3",
+          "description": "Exports VRChat avatars (.vavatar) and props (.vprop) for Avatar Live. Menu: Curious Bobby > Avatar Exporter / Prop Exporter. English, 한국어, 日本語, 简体中文.",
+          "author": {
+            "name": "Curious Bobby Co.",
+            "url": "https://github.com/zzubi-works"
+          },
+          "license": "See LICENSE.md",
+          "keywords": [
+            "avatar live",
+            "vrchat",
+            "exporter",
+            "curious bobby"
+          ],
+          "vpmDependencies": {},
+          "legacyFolders": {},
+          "legacyFiles": {},
+          "hideInEditor": false,
+          "url": "https://github.com/zzubi-works/avatar-exporter/releases/download/v1.0.11/com.curiousbobby.avatar-exporter-1.0.11.zip",
+          "zipSHA256": "02ddea93ffaa69ae2985444a40df007818be7ff4b4b83f9074384f23e6fba18f"
+        },
         "1.0.10": {
           "name": "com.curiousbobby.avatar-exporter",
           "displayName": "Curious Bobby - Avatar Exporter",
